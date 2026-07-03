@@ -1,0 +1,13 @@
+{
+  "id": "linear",
+  "name": "linear",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "description": "Linear sync — push tracker rows (status, score, report link) into Linear issues; pull Linear state back as a reviewable diff.",
+  "hooks": ["export"],
+  "requiredEnv": ["LINEAR_API_KEY"],
+  "allowedHosts": ["api.linear.app"],
+  "skill": "skill.md",
+  "humanInTheLoop": true,
+  "homepage": "https://github.com/cinnamennen/career-ops-plugin-linear"
+}
